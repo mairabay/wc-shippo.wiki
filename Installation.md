@@ -37,11 +37,14 @@ Note: Even if this field is enabled, the buffer will only be applied if you have
 ## Use Store Address if Vendor Missing
 
 For stores with WCMp: 
-- **Checked**: if the Vendor does not have an address, or if the product is sold by the admin, the plugin will use your WooCommerce store address.
-- **Unchecked**: the plugin will not be able to calculate the shipping, because there is no From address to use for calculating the shipping.
+- **Checked**: If the Vendor does not have an address, or if the product is sold by the admin, the plugin will use your WooCommerce store address.
+- **Unchecked**: 
+   - If the Vendor does not have an address, or if the product is sold by the admin, the plugin will not be able to calculate the shipping (because there is no _From_ address to use).
    - Buyers might see _No shipping options available_ in cart and checkout, and won't be able to check out
-   - This can be useful for debugging purposes
+   - This can be useful for debugging purposes.
 
 For simple (non-WCMp) stores: 
-- **Checked**: the store's address will be used as the _From_ address when calculating shipping.
-- **Unchecked**: this setting can be useful for debugging. Otherwise, buyers might see _No shipping options available_ message in cart and checkout, and won't be able to check out. 
+- **Checked**: The store's address will be used as the _From_ address when calculating shipping.
+- **Unchecked**: 
+     - This setting can be useful for debugging.
+     - If used on your live site, buyers might see _No shipping options available_ message in cart and checkout, and won't be able to check out. 
