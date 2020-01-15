@@ -1,3 +1,5 @@
+# WC Shippo Wiki
+
 Welcome to the WC-Shippo Wiki!
 
 * FAQ
