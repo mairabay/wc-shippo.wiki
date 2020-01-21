@@ -1,4 +1,4 @@
-# Installation Instructions
+# Installation Guide
 
 After installing and activating the plugin, you need to add the following configuration to make it work:
 1. [General plugin setup](#general-plugin-setup)
@@ -136,11 +136,14 @@ For regular (non-WCMp) stores, you need to also do the following setup:
 
 ## Setup for WCMp stores
 
-For WCMp, you need to make sure that all your vendors have an address.
-- Please ask your vendors to add their full address, as explained [here](https://wc-marketplace.com/knowledgebase/setting-wcmp-vendor-guide/#nav-2).
-- You can check if a vendor has setup their address by going [here](https://wc-marketplace.com/knowledgebase/vendors-submenu/#nav-3).
-- If you also sell products in your marketplace as the admin (ie, without a vendor account), make sure you add your store's address as explained in [Setup store address](#setup-store-address).
-
-If a vendor does not have their address setup your buyers might not be able to checkout. See [Use Store Address if Vendor Missing](#use-store-address-if-vendor-missing) for more information.
+For WCMp, you need to:
+1. Make sure that all your vendors have an address.
+    - Please ask your vendors to add their full address, as explained [here](https://wc-marketplace.com/knowledgebase/setting-wcmp-vendor-guide/#nav-2).
+        - You can check if a vendor has setup their address by going [here](https://wc-marketplace.com/knowledgebase/vendors-submenu/#nav-3).
+        - **Important:** If a vendor does not have their address setup your buyers might not be able to checkout. See [Use Store Address if Vendor Missing](#use-store-address-if-vendor-missing) for more information.
+    - If you also sell products in your marketplace as the admin (ie, without a vendor account), make sure you add your store's address as explained in [Setup store address](#setup-store-address).
+        - **Important:** If you don't add this your buyers might not be able to checkout. See [Use Store Address if Vendor Missing](#use-store-address-if-vendor-missing) for more information.
+1. Make sure your vendors add _WC_Shippo_ as one of their shipping methods to the zones where they want to use this shipping method.
+    - They can do this by following the instructions in [here](https://wc-marketplace.com/knowledgebase/wcmp-shipping/#nav-5).
 
 [Back to Installation instructions](#installation-instructions)
