@@ -1,10 +1,10 @@
-# Installation Guide
+# Installation Instructions
 
 After installing and activating the plugin, you need to add the following configuration to make it work:
 1. [General plugin setup](#general-plugin-setup)
 1. [General WooCommerce setup](#general-woocommerce-setup)
 1. [Setup for regular stores (non-WCMp)](#setup-for-regular-stores)
-1. [Setup for WCMp stores](setup-for-wmcp-stores)
+1. [Setup for WCMp stores](#setup-for-wmcp-stores)
 
 
 ***
