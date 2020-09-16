@@ -5,7 +5,7 @@ Here are some of the problems you might encounter when using the plugin:
 ## Shipping Missing At Cart Or Checkout
 If your buyers don't see the shipping quote or they see a message that says _no shipping options were found_ in the cart or during checkout, there are a few reasons why this may be happening:
 1. The plugin is not configured correctly.
-    1. Make sure you have followed all the steps in the Installation guide.
+    1. Make sure you have followed all the steps in the [Installation Guide](/../installation).
     2. If you are still not sure, [check the log files](#how-to-check-log-files) to see if there are any errors.
 2. Your plan has expired or some other plan error. You can [check the log files](#how-to-check-log-files) to see if there are any errors.
 3. There was some error in the connection between the plugin and the backend app that gets the shipping quote. You can [check the log files](#how-to-check-log-files) to see if there are any errors.
