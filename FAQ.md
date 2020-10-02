@@ -87,6 +87,8 @@ If you have a WCMp store:
 1. [Do I have to pay anything to participate in the beta-test?](#cost-of-beta-test)
 2. [Does my store/marketplace have to be launched in order for me to participate?](#environment-to-use)
 3. [Do I have to use the plugin in the live version of my store/marketplace?](#environment-to-use)
+4. How long will it take
+5. Will there be any support
 
 ## Answers:
 
