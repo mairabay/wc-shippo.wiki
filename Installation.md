@@ -1,8 +1,8 @@
 # Pre-Installation
 
 Before installing the plugin, make sure you:
-1. Sign up for Shippo.
-2. If you (or, for WCMp stores, your vendors) will ship **from** outside the USA, you also need to sign up for a shipping carrier (supported by Shippo).
+1. Sign up for [Shippo](https://goshippo.com).
+2. If you (or, for WCMp stores, your vendors) will ship **from** outside the USA, you also need to sign up for a shipping carrier ([supported by Shippo](https://goshippo.com/carriers)).
     * We recommend UPS as they operate globally and have the most user-friendly sign-up process and website.
 
 # Installation Instructions
