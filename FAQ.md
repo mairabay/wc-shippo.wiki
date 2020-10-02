@@ -1,5 +1,15 @@
 # Frequently Asked Questions
 
+## General Questions:
+
+1. What do I need to have setup in order to use this plugin?
+2. Do I need a Shippo account to use this plugin?
+3. Will my vendors need a Shippo account to use this plugin?
+
+# Requirements
+
+
+
 ## Beta-Test FAQ:
 1. [Do I have to pay anything to participate in the beta-test?](#cost-of-beta-test)
 2. [Does my store/marketplace have to be launched in order for me to participate?](#environment-to-use)
