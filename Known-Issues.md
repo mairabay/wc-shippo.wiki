@@ -11,7 +11,7 @@ For WCMp stores only.
 
 There is a small chance you might see two or more of each field in the _Edit Shipping Methods_ dialog box in the _Vendor Dashboard_.
 
-So far this has only happened when installing a new version of the plugin (with a different name) while having the older version still installed on the site. The issue also only happens for the Vendor's shipping zones where our older plugin was already added as a shipping method. If a new shipping zone is added or the shipping method of our plugin is added to a zone that didn't have the older version, the bug does not happen. Also, very oddly, even after uninstalling the older version of our plugin it still appears in the _Shipping Zones_ page for the Vendor. This clearly means that there is some sort of cache issue with WCMp (see cause below for more details).
+So far this has only happened when installing a new version of the plugin (with a different name) while having the older version still installed on the site. The issue also only happens for the Vendor's shipping zones where our older plugin was already added as a shipping method. If a new shipping zone is added or the shipping method of our plugin is added to a zone that didn't have the older version, the bug does not happen. Also, very oddly, even after uninstalling the older version of our plugin it still appears in the _Shipping Zones_ page for the Vendor. This clearly means that there is some sort of cache issue with WCMp (see **Cause** below for more details).
 
 Since this is a very edge case, I haven't really tried to reproduce it. It is very unlikely to happen to you. But just in case, this is what the bug looks like:
 
