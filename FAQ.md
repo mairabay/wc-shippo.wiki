@@ -28,6 +28,7 @@ Here is what you (and, for WCMp stores, possibly your vendors) need in order to 
     * For WCMp stores where vendors will be fully responsible for shipping:
         * The vendors who ship **from** outside the USA will also need to sign up for a carrier account.
     * Make sure the carrier chosen is [supported by Shippo](https://goshippo.com/carriers).
+        * We recommend [UPS](https://ups.com) as they operate globally and have the most user-friendly sign-up process and website.
 
 
 ## Beta-Test FAQ:
