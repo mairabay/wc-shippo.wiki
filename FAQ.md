@@ -8,6 +8,7 @@
 1. [What do I need to have setup in order to use this plugin?](#requirements)
 2. [Do I need a Shippo account to use this plugin?](#shippo-account)
 3. [Will my vendors need a Shippo account to use this plugin?](#shippo-account)
+4. [I am getting an error, or the plugin seems like it's not working.](#errors)
 
 ***
 
@@ -78,6 +79,13 @@ If you have a lot of products, this might sound overwhelming. But note that:
 If you have a WCMp store:
 * You will need to ensure that this information is added for all products, either by the vendors or by yourself (otherwise your buyers might not be able to check out - see [here](https://github.com/mairabay/wc-shippo/wiki/Installation#setup-product-data) for more information and [here](https://github.com/mairabay/wc-shippo/wiki/Troubleshooting#shipping-missing-at-cart-or-checkout) for troubleshooting tips).
     * One simple way to do this is to require products to be approved before published. See the [WCMp user guide](https://wc-marketplace.com/knowledgebase/wcmp-setup-guide/#nav-2) for how to do that.
+
+
+***
+
+### Errors
+
+If you found an error, think the plugin is not working, or suspect a bug, please check out the [Troubleshooting](https://github.com/mairabay/wc-shippo/wiki/Troubleshooting) page.
 
 
 ***
