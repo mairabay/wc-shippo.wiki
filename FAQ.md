@@ -9,6 +9,7 @@
 2. [Do I need a Shippo account to use this plugin?](#shippo-account)
 3. [Will my vendors need a Shippo account to use this plugin?](#shippo-account)
 4. [I am getting an error, or the plugin seems like it's not working.](#errors)
+5. [Does the plugin allow for label creation?](#labels)
 
 ***
 
@@ -86,6 +87,14 @@ If you have a WCMp store:
 ### Errors
 
 If you found an error, think the plugin is not working, or suspect a bug, please check out the [Troubleshooting](https://github.com/mairabay/wc-shippo/wiki/Troubleshooting) page.
+
+***
+
+### Labels
+
+Once your buyers have checked out, the shipper (you or your Vendors) will have to go into their Shippo account and create a label.
+* For WCMp, we will add a feature to create a label from within the vendor dashboard in a future vesion.
+* For regular WooComerce stores, you can use [Shippo's own plugin](https://goshippo.com/partners/woocommerce-shipping-plugin/).
 
 
 ***
